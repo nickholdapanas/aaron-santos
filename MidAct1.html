@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Midterm Activity 1: Lists</title>
+
+    <style>
+
+        .topbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .header {
+            background-color: rgb(3, 3, 77);    
+            margin-top: -10px;
+            position: relative;
+            top: 0;
+            z-index: 1000;
+            color: white;
+        }
+
+        .header p {
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: bold;
+            color: white;
+            text-align: center;
+        }
+
+        .header hr {
+            border: none;
+            border-top: 1px solid white;
+            margin: 0;
+        }
+
+        body {
+            margin: 0 auto;
+            background-color: rgb(251, 235, 214);
+            padding-top: 200px;
+        }
+        
+
+        .inner_background {
+            background-color: rgb(255, 255, 255);
+            border: 1px solid black;
+            border-radius: 10px;
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .main {
+            list-style-type:upper-alpha ;
+        }
+
+        .topic {
+            list-style-type: upper-roman;
+        }
+
+        .subtopic {
+            list-style-type: square;
+        }
+
+        .sub {
+            list-style-type: lower-roman;
+        }
+
+        .mini{
+            list-style-type: disc;
+        }
+
+    </style>
+    
+  </head>
+  
+  <body>
+
+    <div class="topbar">
+        <div class="header">
+            <br><hr>
+            <p style="font-size: 42px;"> Midterm Act 1: Lists </p>
+            <hr><br>
+        </div>
+    </div>
+
+    <div class="inner_background"> 
+
+      <h1>LISTS</h1>
+            <ol class="main">
+            <li>Main Topic 1</li>
+
+            <li>Main Topic 2
+                <ol class="topic">
+                <li>Topic 1</li>
+
+                <li>Topic 2
+                    <ul class="subtopic">
+                    <li>Subtopic 1</li>
+                    <li>Subtopic 2</li>
+                    </ul>
+                </li>
+
+                <li>Topic 3
+                    <ol class="sub">
+                    <li>Subtopic 1</li>
+                    <li>Subtopic 2
+                        <ul class="mini">
+                        <li>minitopic 1</li>
+                        <li>mini topic 2</li>
+                        </ul>
+                    </li>
+                    <li>Subtopic 3</li>
+                    </ol>
+                </li>
+                </ol>
+            </li>
+
+            <li>Main Topic 3</li>
+            </ol>
+      </div>
+  </body>
+</html>

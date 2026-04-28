@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LECTURE 4</title>
+
+    <style>
+
+        .topbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .header {
+            background-color: rgb(3, 3, 77);    
+            margin-top: -10px;
+            position: relative;
+            top: 0;
+            z-index: 1000;
+            color: white;
+        }
+
+        .header p {
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: bold;
+            color: white;
+            text-align: center;
+        }
+
+        .header hr {
+            border: none;
+            border-top: 1px solid white;
+            margin: 0;
+        }
+
+        body {
+            margin: 0 auto;
+            background-color: rgb(251, 235, 214);
+            padding-top: 200px;
+        }
+        
+
+        .inner_background {
+            background-color: rgb(255, 255, 255);
+            border: 1px solid black;
+            border-radius: 10px;
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .inner_background p {
+            font-size: 18px;
+            font-family: Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: bold;
+        }
+
+        .images {
+            display: flex;
+            gap: 20px;
+        }
+
+        .ordered li {
+            list-style-type: upper-roman;
+        }
+
+        .unordered li {
+            list-style-type: square;
+        }
+
+        h1 {
+            font-family: Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+            margin-left: 290px;
+        }
+
+                
+    </style>
+
+
+</head>
+
+<body id="top">
+
+    <div class="topbar">
+        <div class="header">
+            <br><hr>
+            <p style="font-size: 42px;"> Lecture 4: Lists, Links and Images </p>
+            <hr><br>
+        </div> 
+    </div> 
+
+    <h1> Lists </h1>
+
+    <div class="inner_background">
+        <div class="ordered">
+            <p> Ordered List: </p>
+                <ol>
+                    <li>Notebook</li>
+                    <li>Ballpen</li>
+                    <li>Yellow Paper</li>
+                </ol>
+        </div>
+
+        <div class="ordered2">
+
+            <p> Ordered List with Different Starting Point: </p>
+                <ol class="loweralpha-list" start="2">
+                    <li>Notebook</li>
+                    <li value="5">Ballpen</li>
+                    <li>Yellow Paper</li>
+                </ol>
+        </div>
+
+    </div>
+
+    <div class="inner_background">
+        <p> Unordered List: </p>
+        <div class="unordered">
+            <ul>
+                <li>Notebook</li>
+                <li>Ballpen</li>
+                <li>Yellow Paper</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="inner_background">
+        <p> Description List: </p>
+        <div class="description">
+            <dl>
+                <dt>Notebook</dt>
+                <dd>- a small book with blank or ruled pages for writing notes in.</dd>
+                <dt>Ballpen</dt>
+                <dd>- is a pen that dispenses ink over a metal ball at its point</dd>
+            </dl>
+        </div>
+
+    </div>
+
+    <div class="inner_background">
+        <p> Nested List: </p>
+        <div class="nested">
+            <ul>
+                <li>Notebook</li>
+                <li>Pen
+                    <ul>
+                        <li>Sign pen</li>
+                        <li>Ball point pen</li>
+                    </ul>
+                </li>
+                <li>Yellow Pad</li>
+            </ul>
+        </div>
+
+    </div> <hr>
+
+    <h1> Links and Images </h1>
+
+    <div class="inner_background">
+        <p> Absolute Link Example: </p>
+        <a href="http://google.com"> Google </a>
+
+        <p> Relative Link Example: </p>
+        <a href="Menu.html"> Main Menu </a>
+
+        <p> Within the web page: </p>
+        <a href="#top">Back to Top</a>
+
+    </div>
+
+    <div class="inner_background">
+        <p> Setting blank as target: </p>
+        <a href="https://www.w3schools.com/" target="_blank">Visit W3Schools!</a>
+
+        <p> Setting top as target: </p>
+        <a href="template.htm" target="_top">HTML5 tutorial!</a>
+
+    </div>
+
+        <div class="inner_background">
+            <p> Images as Link: </p>
+            <div class="images">
+                <a href="https://pokemondb.net/pokedex/pikachu">
+                    <img src="Images/AshPikachu.jpeg" alt="Pikachu" style="width:280px;height:200px;border: 3px solid black; border-radius: 5px;">
+                </a>
+
+                <a href="https://pokemondb.net/pokedex/eevee">
+                    <img src="Images/Eevee.jpeg" alt="Eevee" style="width:280px;height:200px;border: 3px solid black; border-radius: 5px;">
+                </a>
+
+                <a href="https://pokemondb.net/pokedex/charmander">
+                    <img src="Images/Charmander.jpeg" alt="Charmander" style="width:280px;height:200px;border: 3px solid black; border-radius: 5px;">
+                </a>
+            </div>
+
+        </div>
+
+        <div class="inner_background">
+            <p> Floating Images: </p>
+                <p style="font-weight: 400; font-size: 16px;"><img src="https://static.wikia.nocookie.net/pokemon/images/c/c3/Ash_Dream_Froakie.png/revision/latest?cb=20151127044815" alt="Froakie" style="float:right;width:42px;height:42px;">
+                    The image will float to the right of the text.</p>
+
+                <p style="font-weight: 400; font-size: 16px;"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSziymctlCO4UiZs4LKSsZWK9vz1PPpTe_b4A&s" alt="Chespin" style="float:left;width:42px;height:42px;">
+                    The image will float to the left of the text.</p>
+
+
+
+            </div>
+
+        </div>
+
+    <div class="inner_background">
+        <p> Sample Image Map: </p>
+
+        <img src="Images/masterball.png" usemap="#image-map">
+
+        <map name="image-map">
+            <area target="" alt="Master Ball" title="Master_Ball" href="https://pokemon.fandom.com/wiki/Master_Ball" coords="114,127,90" shape="circle">
+        </map>
+
+
+    </div>
+
+        
+
+
+
+</body>
+
+
+</html>

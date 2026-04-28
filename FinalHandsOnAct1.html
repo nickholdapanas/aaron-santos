@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aaronicle</title>
+
+        <style>
+
+        body {
+            background-color: rgb(27, 18, 65);
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        .headings {
+            background-color: rgb(27, 18, 65);
+            padding: 5px 40px;
+        }
+
+        .content {
+            background-color: rgb(167, 174, 221);
+            padding: 40px;
+        }
+
+        h1 {
+            color: white;
+            font-size: 50px;
+            text-align: center;
+        }
+
+        .profile {
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+        }
+
+        .hello {
+            font-family: serif;
+            padding: 20px;
+        }
+
+        h2, h3, h4 {
+            margin: 5px 0;
+        }
+
+        h2 {
+            font-size: 30px;
+        }
+
+        h4 {
+            font-size: 40px;
+        }
+
+        .headings hr {
+            border: none;
+            border-top: 3px solid white;
+            margin: 10px 0;
+        }
+
+        .background hr,
+        .biography hr {
+            border: none;
+            border-top: 3px solid black;
+            margin: 10px 0;
+        }
+
+        .hello hr {
+            border: none;
+            border-top: 2px solid black;
+            margin: 10px 0;
+        }
+
+        .songs hr {
+            border: none;
+            border-top: 2px solid black;
+            margin: 10px 0;
+        }
+
+        .biography {
+            padding-top: 20px;
+            
+        }
+
+        p {
+            font-size: 20px;
+            color: black;
+            margin: 0;
+        }
+
+        .centered-content {
+            display: flex;
+            gap: 300px;
+        }
+
+        .column {
+            text-align: left;
+        }
+
+        .table_songs, .table_songs th, .table_songs td {
+            border: 2px solid black;
+            padding: 20px;
+            width: 100%;
+          
+        }
+
+        .table_songs {
+            background-color: rgb(239, 229, 229);
+            border-collapse: collapse;
+            margin: 0 auto;
+            text-align: center;
+            
+        }
+
+        .table_songs td {
+          width: 33.33%;
+        }
+
+
+        .song_cover img {
+            height: 280px;
+            width: 280px;
+            border: 1px solid black;
+            border-radius: 30px;
+            
+        }
+
+        .song audio {
+            border: 1px solid black;
+            border-radius: 30px;
+            margin-top: -20px;
+            margin-left: -10px;
+        }
+
+        .two_songs {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+        }
+
+        .inner_table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+        
+        }
+
+        .inner_table .video {
+          width: 90%;       
+          height: auto;
+          margin: 0 auto;
+        }
+
+        .inner_table td {
+          width: 50%;
+        }
+
+        .video {
+            width: 400px;
+            height: 300px;
+            border: 2px solid black;
+            border-radius: 20px;
+            overflow: hidden;
+            margin: 0 auto; 
+            text-align: center;
+            
+        }
+
+      .video video {
+          width: 100%;
+          height: 100%;
+          object-fit: fill; 
+          display: block;
+        }
+
+    </style>
+
+
+</head>
+
+<body>
+
+    <div class="headings">
+        
+        <hr>
+
+        <h1> Welcome to Aaronicle! </h1>
+
+        <hr> 
+
+    </div>
+    
+    <div class="content">
+
+        <div class="profile">
+
+            <a href="https://raw.githubusercontent.com/EironnAlberich/santos_profile/521f6b351f3441171758a7e19a95198dc0f9558f/aaron.jpg">
+            <img src="https://raw.githubusercontent.com/EironnAlberich/santos_profile/521f6b351f3441171758a7e19a95198dc0f9558f/aaron.jpg" 
+            style="width:300px;height:300px;">
+            </a>
+
+            <div class="hello">
+
+                <h2 style="text-align: center; letter-spacing: 5px; color: rgb(2, 2, 74);"> HELLO THERE!  </h2>
+
+                <hr>
+
+                <h4 style="text-align: center; color: rgb(2, 2, 74)"> I am David Aaron S. Santos. </h4>
+
+                <hr
+
+                <br> <br>
+
+                <p style="font-size: 25px;"> I am a second year Information Technology (IT) student at the
+                     University of the East - Manila who desires to learn more about
+                     systems and web development. I desire to use my learnings in this field to
+                     develop systems or websites that prioritizes the convenience of every 
+                     consumer of the Internet. It is a pleasure to have you here. Keep reading 
+                     to get to know me better.
+
+                </p>
+
+            </div>
+
+        </div>
+
+ <div class="background">
+
+    <br>
+    <hr>
+
+    <h2 align="left">BACKGROUND:</h2>
+    <hr> 
+
+    <div class="centered-content">
+        <div class="column">
+            <h3>Education:</h3> <br> 
+            <p>• Kindergarten: St. Fourier School</p> <br> 
+            <p>• Elementary: Acacia Elementary School</p> <br> 
+            <p>• Junior High School: Acacia National High School</p> <br> 
+            <p>• Senior High School: University of the East - Caloocan</p> <br> 
+        </div>
+
+        <div class="column">
+            <h3>Skills:</h3> <br>
+            <p>• Communication and collaboration</p> <br> 
+            <p>• Basic knowledge in programming languages such as Python, Java, C#</p> <br> 
+            <p>• Basic knowledge in HTML and SQL</p> <br>  
+            <p>• Proficient knowledge in research and statistics</p> <br> 
+            <p>• Leadership</p>
+        </div>
+    </div>
+
+</div> <br> <br>
+
+<div class="songs">
+  <hr> <h2> FAVORITE SONGS: </h2> <hr> <br>
+
+  <table class="table_songs"> 
+    
+    <tr>
+      <td><h3>The Only Exception: Paramore</h3></td>
+      <td><h3>Seasons: Wave to Earth</h3></td>
+      <td><h3>Blue: Keshi</h3></td>
+    </tr>
+
+    
+    <tr>
+      <td>
+        <div class="song_cover">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_f6oD4c486UvBaTXB-COrVhg6nkFbjU4Jnw&s">
+        </div>
+        <div class="song"> 
+          <audio controls>
+            <source src="AudiosVideos/The Only Exception.mp3" type="audio/mpeg">
+          </audio>
+        </div>
+      </td>
+      <td>
+        <div class="song_cover">
+          <img src="https://images.genius.com/0d0d6d64e4250a1354765bd5fc1dba98.1000x1000x1.png">
+        </div>
+        <div class="song"> 
+          <audio controls>
+            <source src="AudiosVideos/wave to earth - seasons.mp3" type="audio/mpeg">
+          </audio>
+        </div>
+      </td>
+      <td>
+        <div class="song_cover">
+          <img src="https://images.genius.com/fd24056e805f0ada6a4a772c116dfe52.1000x1000x1.jpg">
+        </div>
+        <div class="song"> 
+          <audio controls>
+            <source src="AudiosVideos/keshi - blue (Audio).mp3" type="audio/mpeg">
+          </audio>
+        </div>
+      </td>
+    </tr>
+
+   
+    <tr>
+      <td colspan="3" style="padding:0; border:none;">
+        <table class="inner_table"> 
+          <tr>
+            <td style="border:2px solid black; text-align:center;"><h3>Spring Day: BTS</h3></td>
+            <td style="border:2px solid black; text-align:center;"><h3>If I Can Stop One Heart <br> From Breaking: Chevy</h3></td>
+          </tr>
+          <tr>
+            <td style="border:2px solid black; text-align:center;">
+              <div class="song_cover">
+                <img src="https://static.wikia.nocookie.net/the-bangtan-boys/images/8/85/You_Never_Walk_Alone_Left_Version_logo.png/revision/latest?cb=20211227184559">
+              </div>
+              <div class="song">
+                <audio controls>
+                  <source src="AudiosVideos/Spring Day - BTS.mp3" type="audio/mpeg">
+                </audio>
+              </div>
+            </td>
+            <td style="border:2px solid black; text-align:center;">
+              <div class="song_cover">
+                <img src="https://static.wikia.nocookie.net/houkai-star-rail/images/0/05/INSIDE.png/revision/latest?cb=20240510062855">
+              </div>
+              <div class="song">
+                <audio controls>
+                  <source src="AudiosVideos/If I Can Stop One Heart From Breaking.mp3" type="audio/mpeg">
+                </audio>
+              </div>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</div> <br> <br> 
+
+<!-- VIDEOS -->
+
+<div class="songs">
+  <hr> <h2> FAVORITE VIDEOS: </h2> <hr> <br> <br> 
+
+  <table class="table_songs"> 
+   
+    <tr>
+      <td><h3>I Remember You - Adventure Time</h3></td>
+      <td><h3>Teyvat Chapter Interlude: Winter Night's <br> Lazzo - Genshin Impact </h3></td>
+      <td><h3>Avatar the Last Airbender - Intro </h3></td>
+    </tr>
+
+ 
+    <tr>
+      <td>
+        <div class="video"> 
+          <video controls>
+            <source src="AudiosVideos/Remember You  Adventure Time - Season 4 DVD  Cartoon Network.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </td>
+      <td>
+        <div class="video"> 
+          <video controls>
+            <source src="AudiosVideos/Genshin Impact  Teyvat Chapter Interlude Teaser A Winter Nights Lazzo.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </td>
+      <td>
+            <div class="video"> 
+                <video controls>
+                  <source src="AudiosVideos/Avatar The Last Airbender Extended Intro.mp4" type="video/mp4">
+                  Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+      </td>
+    </tr>
+
+   
+    <tr>
+      <td colspan="3" style="padding:0; border:none;"> 
+        <table class="inner_table"> 
+          <tr>
+            <td style="border:2px solid black; text-align:center;"><h3>That Distant Shore - Steven Universe</h3></td>
+            <td style="border:2px solid black; text-align:center;"><h3>Amphoreus Saga of Heroes: <br> Honkai Star Rail </h3></td>
+          </tr>
+          <tr>
+            <td style="border:2px solid black; text-align:center;">
+        <div class="video"> 
+          <video controls>
+            <source src="AudiosVideos/Steven Universe - Distant Shore (Lapis Song).mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+            </td>
+            <td style="border:2px solid black; text-align:center;">
+        <div class="video"> 
+          <video controls>
+            <source src="AudiosVideos/Myriad Celestia Trailer Amphoreus Saga of Heroes  Honkai Star Rail.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</div>
+
+        <div class="biography">
+
+            <br>
+
+            <hr>
+
+            <h2> MY BIOGRAPHY: </h2>
+            
+            <hr>
+
+            <br>
+
+            <h3> CHILDHOOD YEARS: </h3>
+
+            <br>
+
+            <p align="justify"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; I was born in 2006 on the 25th day of March, 
+                 which makes me 19 years of age by the
+                 time I’m writing this. However, I’ll be 20 years old in two months, and I could never be ready
+                 for it. I was born in Tondo, Manila, and spent my first two years in Caloocan, although I can
+                 barely recall my life during that time. After that, I spent the rest of my years in Malabon,
+                 where I still live in today. Growing up in a suburban area, I often spent my days indoors. 
+                 Usually, most Filipino kids would be out there going out and playing games with one another; 
+                 however, I was the opposite. Aside from that, I was enrolled in a private school, so my peers 
+                 and social interactions were limited. My childhood mostly consisted of video games such as 
+                 Pokémon, a show and game that I love until today. In fact, I am playing a Pokémon game as I 
+                 am writing this. I’m a multitasker when it comes to my interests. However, my social life 
+                 changed when I hit sixth grade, as it was the time I was transferred to a public school. My
+                 circle of friends grew, but at the time, it was challenging because I didn’t know how to 
+                 socialize, and I could only fixate on my interests. I was also a people-pleaser at the time,
+                 so I mostly went along with the flow. 
+            </p>
+
+            <br> <br>
+
+            <h3> TEENAGE AND COLLEGE YEARS: </h3>
+            <br>
+
+            <p align="justify"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; It wasn't until high school, which was when 
+                I met my friends, who would eventually become my lifelong companions, that I started to 
+                genuinely feel my life’s change. I learned more things about myself, learned how to set 
+                boundaries, and most importantly, I had the time of my life whenever I spent my days with them. 
+                Yet during those days, I was not really the type of person to care much about academics.
+                Sure, I passed my work, but I didn’t pressure myself to do my absolute best, since I only 
+                wanted to spend my time with friends as much as possible. During the pandemic, which was 
+                supposedly the period where the world gradually shifted to digital learning, I found myself
+                missing going outside, but fortunately, the presence of social media enabled me to continue 
+                interacting with my current friends and even make new ones. In terms of academics though,
+                I’d say it was terrible since my house is not really what I’d call a suitable place for 
+                studying, since the environment is noisy, which makes it hard for me to concentrate. 
+                Moreover, my mental health was not really well at that time, which made it even more 
+                challenging for me to study and do tasks. As such, my grades in my third year of high 
+                school dropped significantly, but fortunately, I didn’t have to repeat the year. 
+                It was only then, in tenth grade, that I wanted to be better to validate myself, and so 
+                I did. I got myself stuck in a routine of doing academics, which is something that I have 
+                been doing until now. I spent my senior high school years at the University of the East–Caloocan, 
+                where I took my academics seriously while still enjoying friendships and humor. Those years felt 
+                like home and became some of the best moments of my academic life. I developed a strong passion for
+                learning, especially in Physics, which led me to conduct a Physics-related research project in Grade 
+                12 with the help of supportive teachers and groupmates. One of my biggest regrets was not being able 
+                to take the UPCAT due to scheduling conflicts. Although I passed other Big Four universities, 
+                financial limitations led me back to UE for college. While I was fortunate to earn a scholarship, 
+                the pressure that came with it slowly diminished my passion for learning. College life in IT has been
+                challenging which came with failures, self-doubt, exhaustion. Despite this, I discovered an interest in
+                databases, the subject I’ve enjoyed most so far. Now, even as things feel overwhelming, 
+                I still want to push forward. As one professor once told me, 
+                I have no choice but to do it, and somehow, those words have become a source of comfort.
+            </p>
+
+
+
+        </div>
+    
+
+     </div>
+
+
+    
+</body>
+
+
+
+</html>

@@ -1,0 +1,259 @@
+.header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-left: 30px;
+    background-color: #4f8c7a;
+}
+
+
+.header p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    font-size: 35px;
+    color: white;
+}
+
+.tabs {
+    display:flex;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    background-color: #a2ccc0;
+    padding: 20px;
+    margin-left: -30px;
+    margin-bottom: -50px;
+}
+
+.tab_link {
+    margin-right: 30px;
+    margin: 0 auto;
+}
+
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.home {
+    display: flow-root;
+}
+
+.home img {
+    margin-top: -75px;
+    margin-right: 100px;
+    float: right;
+}
+
+.intro {
+    background-color: #e1e2dc;
+}
+
+.test {
+    background-color: #e1e2dc;
+    font-size: 22px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+    padding-top: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 20px;
+}
+
+.enneagram {
+    display: flow-root;
+}
+
+.enneagram img {
+    float: right;
+    height: auto;
+}
+
+/* ANDITO UNG TEXT */
+.enneagram_intro {
+    font-size: 22px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+    margin-left: 50px;
+    margin-right: 50px;
+    scroll-margin-top: 150px;
+}
+
+.reformer {
+    background-color: #e1e2dc;
+    font-size: 22px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+    padding-top: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 20px;
+    scroll-margin-top: 50px;
+}
+
+.helper {
+    background-color: #e1e2dc;
+    font-size: 22px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+    padding-top: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 20px;
+    scroll-margin-top: 50px;
+}
+
+.achiever {
+    background-color: #e1e2dc;
+    font-size: 22px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+    padding-top: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 20px;
+    scroll-margin-top: 50px;
+}
+
+.individualist {
+    background-color: #e1e2dc;
+    font-size: 22px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+    padding-top: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 20px;
+    scroll-margin-top: 50px;
+}
+
+.investigator {
+    background-color: #e1e2dc;
+    font-size: 22px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+    padding-top: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 20px;
+    scroll-margin-top: 50px;
+}
+
+.loyalist {
+    background-color: #e1e2dc;
+    font-size: 22px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+    padding-top: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 20px;
+    scroll-margin-top: 50px;
+}
+
+.enthusiast {
+    background-color: #e1e2dc;
+    font-size: 22px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+    padding-top: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 20px;
+    scroll-margin-top: 50px;
+}
+
+.challenger {
+    background-color: #e1e2dc;
+    font-size: 22px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+    padding-top: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 20px;
+    scroll-margin-top: 50px;
+}
+
+.peacemaker {
+    background-color: #e1e2dc;
+    font-size: 22px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: justify;
+    padding-top: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 20px;
+    scroll-margin-top: 50px;
+}
+
+
+dt {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.content {
+    list-style-type: none;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 150px;
+}
+
+a:link {
+    color: #194c3c;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #194c3c;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #194c3c;
+    text-decoration: none;
+}
+
+.reformer_img, .achiever_img, .investigator_img, .enthusiast_img, .peacemaker_img {
+    float: left;
+}
+
+.helper_img, .individualist_img, .loyalist_img, .challenger_img {
+    float: right;
+}
+
+.footing {
+    display: flex;
+    gap: 250px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-left: 100px;
+    background-color: #a2ccc0;
+}
+
+
+table {
+    margin: 0 auto;
+    padding: 20px;
+    border: 5px solid #405d60;
+}
+
+tr, td {
+    padding: 10px;
+    border: 3px solid #405d60;
+    border-collapse: collapse;
+}
+
+.people_img {
+    width: 350px;
+    height: 350px;
+    border-radius: 25px;
+    border: 3px dashed;
+}

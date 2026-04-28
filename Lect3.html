@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture 3</title>
+
+    <style>
+
+        .topbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .header {
+            background-color: rgb(3, 3, 77);    
+            margin-top: -10px;
+            position: relative;
+            top: 0;
+            z-index: 1000;
+            color: white;
+        }
+
+        .header p {
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: bold;
+            color: white;
+            text-align: center;
+        }
+
+        .header hr {
+            border: none;
+            border-top: 1px solid white;
+            margin: 0;
+        }
+
+        body {
+            margin: 0 auto;
+            background-color: rgb(251, 235, 214);
+            padding-top: 200px;
+        }
+        
+
+        .inner_background {
+            background-color: rgb(255, 255, 255);
+            border: 1px solid black;
+            border-radius: 10px;
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 50px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        table, th, td{
+            border: 1px solid black;
+            font-size: 25px;
+            text-align: left;
+        }
+
+        .table_info {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .image_name {
+            text-align: center;
+        }
+
+        .desc_list {
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .desc_def {
+            font-size: 20px;
+        }
+
+        .image_center  {
+            height: 300px;
+            width: 500px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .caption_center {
+            text-align: center;
+            font-size: 18px;
+            font-style: italic;
+        }
+
+    </style>
+
+</head>
+
+<body>
+    
+    <div class="topbar">
+        <div class="header">
+            <br><hr>
+            <p style="font-size: 42px;"> Lecture 3: HTML Tables </p>
+            <hr><br>
+        </div> 
+    </div> 
+
+    <div class="inner_background">
+        <table class="table_info">
+        <thead>
+        <tr>
+            <th>Name: David Aaron S. Santos</th>
+
+        </tr>
+
+        <tr>
+
+            <th>Section: ITDD</th>
+
+        </tr>
+
+        <tr>
+
+            <th> Date Today: February 4, 2026</th>
+        </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td class="image_name"> Table Structure and Tags</td>
+            </tr>
+
+            <tr> 
+                <td> <img src="https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Building_and_updating_the_DOM_tree/sample1-tabledom.jpg" class="image_center">
+                <figcaption class="caption_center"> <strong> Figure 1. </strong> Basic Table Structure and Tags </figcaption> </td>
+            </tr>
+
+
+            <tr>
+                <td class="table_label"> 
+
+                    <strong> Terms and Definitions: </strong>
+                    <dl>
+                        <dt class="desc_list"> &lt table &gt  </dt>
+                        <dd class="desc_def"> This tag defines a table. </dd> <br> 
+
+                        <dt class="desc_list"> &lt tbody &gt  </dt>
+                        <dd class="desc_def"> This tag groups the contents inside its body. </dd> <br>  
+
+                        <dt class="desc_list"> &lt tr &gt  </dt>
+                        <dd class="desc_def"> This tag defines the rows in a table. </dd> <br> 
+
+                        <dt class="desc_list"> &lt td &gt  </dt>
+                        <dd class="desc_def"> This tag defines the cells in a table. </dd>
+
+                    </dl>
+                    
+                </td>
+                
+            </tr>
+            
+            <tfoot> 
+            <tr>
+                <td> <strong> References: </strong> <br> <br> 
+                    
+                    <dt> Building and updating the DOM tree - Web APIs | MDN. (2025, October 20).  </dt>
+                    <dd> https://developer.mozilla.org/en-US/docs/Web/<br> API/Document_Object_Model/
+                    Building_and_updating_the_DOM_tree </dd>
+
+                    <br> 
+
+                    <dt> W3Schools.com. (n.d.). </dt>
+                    <dd> https://www.w3schools.com/html/html_tables.asp </dd>
+
+                </td>
+                
+                
+            </tr>
+
+            </tfoot>
+
+            
+
+
+        </tbody>
+
+        </table>
+    </div>
+    
+</body>
+</html>

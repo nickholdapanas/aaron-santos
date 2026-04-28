@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <style>
+
+        .header {
+            background-color: rgb(3, 3, 77);    
+            margin-top: -10px;
+            position: relative;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header p {
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: bold;
+            color: white;
+            text-align: center;
+        }
+
+        .header hr {
+            border: none;
+            border-top: 1px solid white;
+            margin: 0;
+        }
+
+
+        .topbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .navbar {
+            width: 100;
+        }
+
+        .tabs {
+            background-color: rgb(78, 78, 118);
+            color: white;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: bold;
+            font-size: 20px;
+            margin-top: 0;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            gap: 0;
+        }
+
+        .tab_link {
+            color: rgba(255, 235, 220, 0.88);
+            font-size: 16px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            letter-spacing: 3px;
+            text-decoration: none;
+            text-transform: uppercase;
+            padding: 16px 48px;
+            display: inline-block;
+            position: relative;
+            transition: color 0.25s ease, background 0.25s ease;
+         }
+
+        .tab_link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 2px;
+            background: #f5e6c8;
+            transition: width 0.3s ease;
+        }
+
+
+        .tab_link:hover {
+            color: #f5e6c8;
+            background: rgba(255, 255, 255, 0.08);
+            text-decoration: none;
+        }
+
+
+        .tab_link:hover::after {
+            width: 60%;
+        }
+
+
+        .tabs .active {
+            color: #f5e6c8;
+            background: rgba(255, 255, 255, 0.1);
+            text-decoration: none;
+        }
+
+
+        .tabs .active::after {
+            width: 60%;
+        }
+
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0 auto;
+            background-color: rgb(251, 235, 214);
+            padding-top: 200px;
+        }
+
+        /* background for all */
+        .inner_background {
+            background-color: rgb(216, 221, 249);
+            border: 1px solid black;
+            border-radius: 10px;
+            max-width: 1250px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        /* welcome*/ 
+
+        .welcome {
+            background-color: rgb(216, 221, 249);
+            border: 1px solid black;
+            border-radius: 10px;
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .welcome hr {
+            border: 1px solid black;
+        }
+
+        .hello {
+            font-size: 42px;
+            font-weight: bold;
+            text-align: center; 
+            letter-spacing: 5px; 
+            color: rgb(2, 2, 74);
+        }
+
+        .my_name {
+            font-size: 32px;
+            text-align: center; 
+            color: rgb(2, 2, 74)
+        }
+
+        .about_me {
+            font-size: 20px;
+            text-align: justify;
+        }
+
+        .profile_pic {
+            display: flex;
+            align-items: center;   
+            gap: 120px;             
+        }
+
+        .profile_pic img {
+            margin-top: 20px;
+            margin-left: 50px;
+            height: 300px;
+            width: 320px;
+            border: 2px solid black;
+            border-radius: 30px;
+        }
+
+        /* periods */
+
+        .period p {
+            font-size: 32px;
+            font-weight: bold;
+            color: rgb(4, 9, 66);
+            margin-left: 110px;
+        }
+
+        .lectures {
+            display: flex;
+            flex-wrap: wrap;
+            column-gap: 90px;
+            row-gap: 30px;
+            margin-left: 20px;
+            margin-right: 20px;
+            
+        }
+
+        .lecture_card {
+            width: 220px;
+            text-align: center;
+        }
+
+        .lecture_card img {
+            width: 220px;
+            height: 210px;
+            border: 2px solid black;
+            border-radius: 15px;
+            display: block;
+        }
+
+        .lecture_card p {
+            width: 225px;
+            margin-left: -10px;
+            font-size: 18px;
+            margin-top: 8px;
+            padding: 8px;
+            color: rgb(4, 9, 66);
+            font-weight: bold;
+            background-color: rgb(255, 253, 253);
+            border: 1px solid black;
+            border-radius: 5px;
+        }
+
+        .welcome, .prelims, .midterms, .finals{
+            scroll-margin-top: 260px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    
+    <div class="topbar">
+        <div class="header">
+            <br><hr>
+            <p style="font-size: 42px;"> Aaronicle - Portfolio </p>
+            <hr><br>
+        </div>
+
+
+
+        <div class="navbar">
+            <div class="tabs_header">
+                <nav class="tabs">
+                    <a href="#welcome" class="tab_link active"> Welcome </a>
+                    <a href="#prelim" class="tab_link">Prelims</a>
+                    <a href="#midterm" class="tab_link">Midterms</a>
+                    <a href="#finals" class="tab_link">Finals</a>
+                </nav>
+            </div>
+        </div>
+    </div>
+
+    <div class="welcome" id="welcome">
+
+        <div class="profile_pic">
+            <img src="https://i.pinimg.com/736x/a3/61/66/a361669df7def9745303441557ae4fb9.jpg" alt="Profile">
+            
+            <div class="text_block">
+                <p class="hello"> HELLO THERE! </p>
+                <hr>
+                <p class="my_name"> I am David Aaron S. Santos. </p>
+                <hr>
+            </div>
+        </div>
+
+        <br> <br>
+        <p class="about_me"> I am a second year Information Technology (IT) student at the
+                     University of the East - Manila who desires to learn more about
+                     systems and web development. I desire to use my learnings in this field to
+                     develop systems or websites that prioritizes the convenience of every 
+                     consumer of the Internet. It is a pleasure to have you here. Keep reading 
+                     to get to know me better.
+        </p>
+
+    </div>
+
+    <div class="prelims" id="prelim">
+        <div class="period"> 
+            <p> PRELIMS: </p>
+        </div>
+
+        <div class="inner_background">
+
+            <div class="lectures">
+                <div class="lecture_card">
+                    <a href="PrelimLect1.pdf" target="_blank"> 
+                        <img src="https://thumbs.dreamstime.com/b/blue-file-folder-documents-icon-isolated-white-34337927.jpg">
+                    </a>
+
+                    <a href="PrelimLect1.pdf" target="_blank">
+                        <p>Lecture 1: HTML Basics</p>
+                    </a>
+                </div>
+
+                 <div class="lecture_card">
+                    <a href="Lect2.html" target="_blank">
+                        <img src="https://thumbs.dreamstime.com/b/blue-file-folder-documents-icon-isolated-white-34337927.jpg">
+                    </a>
+                    <a href="Lect2.html" target="_blank">
+                    <p>Lecture 2: HTML Elements</p></a>
+                </div>
+
+                <div class="lecture_card">
+                    <a href="Lect3.html" target="_blank">
+                        <img src="https://thumbs.dreamstime.com/b/blue-file-folder-documents-icon-isolated-white-34337927.jpg">
+                    </a>
+                    <a href="Lect3.html" target="_blank">
+                    <p>Lecture 3: Tables</p> </a>
+                </div>
+
+                <div class="lecture_card">
+                    <a href="FinalHandsOnAct1.html" target="_blank">
+                        <img src="https://thumbs.dreamstime.com/b/blue-file-folder-documents-icon-isolated-white-34337927.jpg">
+                    </a>
+                    <a href="FinalHandsOnAct1.html" target="_blank">
+                        <p>Developer's Page </p></a>
+                </div> 
+
+                <div class="lecture_card">
+                    <a href="PreQuiz1.html" target="_blank">
+                        <img src="https://thumbs.dreamstime.com/b/blue-file-folder-documents-icon-isolated-white-34337927.jpg">
+                    </a>
+                    <a href="PreQuiz1.html" target="_blank">
+                    <p>Hands-on Quiz 1</p> </a>
+                </div>
+
+                <div class="lecture_card">
+                    <a href="Prelim Exam/Index.html" target="_blank">
+                    <img src="https://thumbs.dreamstime.com/b/blue-file-folder-documents-icon-isolated-white-34337927.jpg">
+                    </a> 
+                    <a href="Prelim Exam/Index.html" target="_blank">
+                    <p>Hands-on Prelim Exam</p> </a>
+                </div>
+
+            </div>
+
+        </div>
+    
+    <!-- MIDTERMS!!!!-->
+
+
+    <div class="midterms" id="midterm">
+        <div class="period"> 
+            <p> MIDTERMS: </p>
+        </div>
+
+        <div class="inner_background">
+
+            <div class="lectures">
+
+                <div class="lecture_card">
+                    <a href="Lect4.html" target="_blank">
+                        <img src="https://thumbs.dreamstime.com/b/blue-file-folder-documents-icon-isolated-white-34337927.jpg">
+                    </a>
+                    <a href="Lect4.html" target="_blank">
+                    <p>Lecture 4: List, Links, and Images</p></a>
+                </div>
+
+                <div class="lecture_card">
+                    <a href="Lect5.html" target="_blank">
+                    <img src="https://thumbs.dreamstime.com/b/blue-file-folder-documents-icon-isolated-white-34337927.jpg">
+                    </a>
+                    <a href="Lect5.html" target="_blank">
+                    <p>Lecture 5: CSS</p></a>
+                </div>
+
+                <div class="lecture_card">
+                    <a href="MidAct1.html" target="_blank"> 
+                    <img src="https://thumbs.dreamstime.com/b/blue-file-folder-documents-icon-isolated-white-34337927.jpg">
+                    </a>
+                    <a href="MidAct1.html" target="_blank"> 
+                    <p>Midterm Activity 1: Lists - Table of Contents </p> </a>
+                </div>
+
+
+                 <div class="lecture_card">
+                    <a href="Image Map/MidLect6.html" target="_blank">
+                        <img src="https://thumbs.dreamstime.com/b/blue-file-folder-documents-icon-isolated-white-34337927.jpg">
+                    </a>
+                    <a href="Image Map/MidLect6.html" target="_blank">
+                    <p>Midterm Activity 3: Image and Image Mapping</p></a>
+                </div>
+
+                <div class="lecture_card">
+                    <a href="Midterm Exam/MidExam.html" target="_blank">
+                        <img src="https://thumbs.dreamstime.com/b/blue-file-folder-documents-icon-isolated-white-34337927.jpg">
+                    </a>
+                    <a href="Midterm Exam/MidExam.html" target="_blank">
+                    <p>Hands-on Exam: Menu </p></a>
+                </div> 
+
+                <div class="lecture_card">
+                    <a href="Midterm Exam/MidtermExam.html" target="_blank">
+                        <img src="https://thumbs.dreamstime.com/b/blue-file-folder-documents-icon-isolated-white-34337927.jpg">
+                    </a>
+                    <a href="Midterm Exam/MidtermExam.html" target="_blank">
+                    <p>Hands-on Exam: Enneagram </p> </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    <div class="finals" id="finals">
+        <div class="period"> 
+            <p> FINALS: </p>
+        </div>
+
+        <div class="inner_background">
+
+            <div class="lectures">
+
+                <div class="lecture_card">
+                    <a href="Lect6.html" target="_blank">
+                    <img src="https://thumbs.dreamstime.com/b/blue-file-folder-documents-icon-isolated-white-34337927.jpg">
+                    </a>
+                    <a href="Lect6.html" target="_blank">
+                    <p>Lecture 6: Multimedia and Forms</p></a>
+                </div>
+
+                <div class="lecture_card">
+                    <a href="Lect7.pdf" target="_blank">
+                    <img src="https://thumbs.dreamstime.com/b/blue-file-folder-documents-icon-isolated-white-34337927.jpg">
+                    </a>
+                    <a href="Lect7.pdf" target="_blank">
+                    <p>Lecture 7: Bootstrap</p></a>
+                </div>
+
+                 <div class="lecture_card">
+                    <a href="FinAct2.html" target="_blank">
+                        <img src="https://thumbs.dreamstime.com/b/blue-file-folder-documents-icon-isolated-white-34337927.jpg">
+                    </a>
+                    <a href="FinAct2.html" target="_blank">
+                        <p>Final Activity 2 - Admission Form</p>
+                    </a>
+                </div>
+
+                <div class="lecture_card">
+                    <img src="https://thumbs.dreamstime.com/b/blue-file-folder-documents-icon-isolated-white-34337927.jpg">
+                    <p>Project Proposal: Bayan-iki </p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+    
+
+    
+
+
+    
+
+    
+</body>
+</html>
